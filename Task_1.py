@@ -82,8 +82,7 @@ unscaled_group_sizes = (
 print("\nUnscaled Group Sizes:", unscaled_group_sizes)
 
 
-
-# K-Means without scaling
+# applying standard scaler
 
 scaler = StandardScaler()
 
@@ -120,3 +119,20 @@ results_1 = {
 }
 print()
 print(results_1)
+
+
+
+# ==========================================
+# Answer 1.7
+# ==========================================
+
+# The release_year column has a much larger numerical range than the other features. 
+# Since K-Means uses distance calculations, release_year dominates the distance, giving it disproportionate influence over the resulting clusters.
+
+
+# ==========================================
+# Answer 1.8
+# ==========================================
+
+# StandardScaler transforms each feature to have a mean of approximately zero and a standard deviation of one.
+# This brings all features to a comparable scale and prevents release_year from dominating distance calculations.
